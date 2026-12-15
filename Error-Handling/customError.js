@@ -14,8 +14,8 @@ function getUserUrl(id) {
     return `https://jsonplaceholder.typicode.com/users/${id}`;
 }
 
-// Try adding 1, 10, and 2.5. Predict which ones will throw.
-for (const id of [3, 0, 11, 5]) {
+// Predict which IDs will throw, including the endpoints and a decimal.
+for (const id of [3, 0, 1, 10, 11, 2.5, 5]) {
     try {
         console.log(getUserUrl(id));
     } catch (error) {
